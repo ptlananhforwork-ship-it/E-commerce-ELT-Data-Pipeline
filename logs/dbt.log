@@ -1,0 +1,403 @@
+{"data":{"log_version":3,"version":"=2.0.0-preview.173"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019db13c-9ede-78c0-bc92-c7d4b9e5b0ae","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.173","name":"MainReportVersion","pid":8648,"thread":"tokio-rt-worker","ts":"2026-04-21T18:10:33.340569Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019db13c-9ede-78c0-bc92-c7d4b9e5b0ae","level":"debug","msg":"running dbt-fusion with argumets {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":8648,"thread":"tokio-rt-worker","ts":"2026-04-21T18:10:33.340811Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019db13c-9ede-78c0-bc92-c7d4b9e5b0ae","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":8648,"thread":"tokio-rt-worker","ts":"2026-04-21T18:10:33.353141Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019db13c-9ede-78c0-bc92-c7d4b9e5b0ae","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":8648,"thread":"tokio-rt-worker","ts":"2026-04-21T18:10:33.354911Z"}}
+{"data":{"completed_at":"2026-04-21T18:10:34.586323Z","elapsed":1.2489043474197388,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019db13c-9ede-78c0-bc92-c7d4b9e5b0ae","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [1.2s]","name":"CommandCompleted","pid":8648,"thread":"tokio-rt-worker","ts":"2026-04-21T18:10:34.588043Z"}}
+{"data":{"log_version":3,"version":"=2.0.0-preview.173"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019db142-cbbc-7bf3-9e6c-29c8bb36a8c3","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.173","name":"MainReportVersion","pid":9644,"thread":"tokio-rt-worker","ts":"2026-04-21T18:17:18.018370Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019db142-cbbc-7bf3-9e6c-29c8bb36a8c3","level":"debug","msg":"running dbt-fusion with argumets {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":9644,"thread":"tokio-rt-worker","ts":"2026-04-21T18:17:18.018414Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019db142-cbbc-7bf3-9e6c-29c8bb36a8c3","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":9644,"thread":"tokio-rt-worker","ts":"2026-04-21T18:17:18.025548Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019db142-cbbc-7bf3-9e6c-29c8bb36a8c3","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":9644,"thread":"tokio-rt-worker","ts":"2026-04-21T18:17:18.026124Z"}}
+{"data":{"completed_at":"2026-04-21T18:17:18.741263Z","elapsed":0.7232969999313354,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019db142-cbbc-7bf3-9e6c-29c8bb36a8c3","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [723ms]","name":"CommandCompleted","pid":9644,"thread":"tokio-rt-worker","ts":"2026-04-21T18:17:18.741382Z"}}
+{"data":{"log_version":3,"version":"=2.0.0-preview.173"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019db2e8-147c-73e1-a8f6-3e7ce4230e1c","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.173","name":"MainReportVersion","pid":6444,"thread":"tokio-rt-worker","ts":"2026-04-22T01:57:27.297875Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019db2e8-147c-73e1-a8f6-3e7ce4230e1c","level":"debug","msg":"running dbt-fusion with argumets {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":6444,"thread":"tokio-rt-worker","ts":"2026-04-22T01:57:27.298040Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019db2e8-147c-73e1-a8f6-3e7ce4230e1c","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":6444,"thread":"tokio-rt-worker","ts":"2026-04-22T01:57:27.302293Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019db2e8-147c-73e1-a8f6-3e7ce4230e1c","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":6444,"thread":"tokio-rt-worker","ts":"2026-04-22T01:57:27.302822Z"}}
+{"data":{"completed_at":"2026-04-22T01:57:28.080568Z","elapsed":0.7829194068908691,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019db2e8-147c-73e1-a8f6-3e7ce4230e1c","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [782ms]","name":"CommandCompleted","pid":6444,"thread":"tokio-rt-worker","ts":"2026-04-22T01:57:28.080684Z"}}
+{"data":{"log_version":3,"version":"=2.0.0-preview.173"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019db4cd-fb22-7382-862d-b5d75020ebc3","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.173","name":"MainReportVersion","pid":4176,"thread":"tokio-rt-worker","ts":"2026-04-22T10:48:11.396071Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019db4cd-fb22-7382-862d-b5d75020ebc3","level":"debug","msg":"running dbt-fusion with argumets {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":4176,"thread":"tokio-rt-worker","ts":"2026-04-22T10:48:11.396272Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019db4cd-fb22-7382-862d-b5d75020ebc3","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":4176,"thread":"tokio-rt-worker","ts":"2026-04-22T10:48:11.401610Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019db4cd-fb22-7382-862d-b5d75020ebc3","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":4176,"thread":"tokio-rt-worker","ts":"2026-04-22T10:48:11.402182Z"}}
+{"data":{"completed_at":"2026-04-22T10:48:12.209993Z","elapsed":0.8162156343460083,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019db4cd-fb22-7382-862d-b5d75020ebc3","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [816ms]","name":"CommandCompleted","pid":4176,"thread":"tokio-rt-worker","ts":"2026-04-22T10:48:12.210135Z"}}
+{"data":{"log_version":3,"version":"=2.0.0-preview.173"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019dc90f-a8f0-7b13-93ec-41a185163589","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.173","name":"MainReportVersion","pid":9108,"thread":"tokio-rt-worker","ts":"2026-04-26T09:12:20.140548Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019dc90f-a8f0-7b13-93ec-41a185163589","level":"debug","msg":"running dbt-fusion with argumets {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":9108,"thread":"tokio-rt-worker","ts":"2026-04-26T09:12:20.140739Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019dc90f-a8f0-7b13-93ec-41a185163589","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":9108,"thread":"tokio-rt-worker","ts":"2026-04-26T09:12:20.152109Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019dc90f-a8f0-7b13-93ec-41a185163589","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":9108,"thread":"tokio-rt-worker","ts":"2026-04-26T09:12:20.153662Z"}}
+{"data":{"completed_at":"2026-04-26T09:12:21.739848Z","elapsed":1.6017102003097534,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019dc90f-a8f0-7b13-93ec-41a185163589","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [1.6s]","name":"CommandCompleted","pid":9108,"thread":"tokio-rt-worker","ts":"2026-04-26T09:12:21.741628Z"}}
+{"data":{"log_version":3,"version":"=2.0.0-preview.173"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019e0c5d-b85e-7b40-ae0f-fd9731d95909","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.173","name":"MainReportVersion","pid":5728,"thread":"tokio-rt-worker","ts":"2026-05-09T10:52:11.029810Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019e0c5d-b85e-7b40-ae0f-fd9731d95909","level":"debug","msg":"running dbt-fusion with argumets {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":5728,"thread":"tokio-rt-worker","ts":"2026-05-09T10:52:11.034513Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019e0c5d-b85e-7b40-ae0f-fd9731d95909","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":5728,"thread":"tokio-rt-worker","ts":"2026-05-09T10:52:11.882377Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019e0c5d-b85e-7b40-ae0f-fd9731d95909","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":5728,"thread":"tokio-rt-worker","ts":"2026-05-09T10:52:11.999772Z"}}
+{"data":{"completed_at":"2026-05-09T10:52:13.226822Z","elapsed":2.491830348968506,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019e0c5d-b85e-7b40-ae0f-fd9731d95909","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [2.5s]","name":"CommandCompleted","pid":5728,"thread":"tokio-rt-worker","ts":"2026-05-09T10:52:13.332804Z"}}
+{"data":{"log_version":3,"version":"=2.0.0-preview.173"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019e48c6-b4c6-71c1-a1c1-db8969297538","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.173","name":"MainReportVersion","pid":5708,"thread":"tokio-rt-worker","ts":"2026-05-21T04:24:02.713757Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019e48c6-b4c6-71c1-a1c1-db8969297538","level":"debug","msg":"running dbt-fusion with argumets {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":5708,"thread":"tokio-rt-worker","ts":"2026-05-21T04:24:02.713989Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019e48c6-b4c6-71c1-a1c1-db8969297538","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":5708,"thread":"tokio-rt-worker","ts":"2026-05-21T04:24:02.753060Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019e48c6-b4c6-71c1-a1c1-db8969297538","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":5708,"thread":"tokio-rt-worker","ts":"2026-05-21T04:24:02.757126Z"}}
+{"data":{"completed_at":"2026-05-21T04:24:06.793438Z","elapsed":4.09455680847168,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019e48c6-b4c6-71c1-a1c1-db8969297538","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [4.1s]","name":"CommandCompleted","pid":5708,"thread":"tokio-rt-worker","ts":"2026-05-21T04:24:06.799910Z"}}
+==================== 2026-05-21T04:53:43.863762Z | 019e48e1-e313-7e63-af7b-b23e990eb186 ====================
+04:53:43.863962 [info ]: Installing dbt project and profile setup
+04:53:44.004387 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+04:53:44.008426 [info ]: Success Project created successfully!
+04:53:44.026852 [info ]: Info Project name: jaffle_shop
+04:53:44.027266 [info ]: Info Project directory: jaffle_shop
+04:53:44.207275 [info ]: Info Setting up your profile...
+04:53:44.354229 [info ]: Info Creating new profile...
+{"data":{"log_version":3,"version":"=2.0.0-preview.176"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019e48e3-f53a-74a0-8e7a-1658019950c9","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.176","name":"MainReportVersion","pid":5448,"thread":"tokio-rt-worker","ts":"2026-05-21T04:55:59.549998Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019e48e3-f53a-74a0-8e7a-1658019950c9","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":5448,"thread":"tokio-rt-worker","ts":"2026-05-21T04:55:59.550040Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019e48e3-f53a-74a0-8e7a-1658019950c9","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":5448,"thread":"tokio-rt-worker","ts":"2026-05-21T04:55:59.555774Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019e48e3-f53a-74a0-8e7a-1658019950c9","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":5448,"thread":"tokio-rt-worker","ts":"2026-05-21T04:55:59.556276Z"}}
+{"data":{"completed_at":"2026-05-21T04:56:00.370194Z","elapsed":0.8204466104507446,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019e48e3-f53a-74a0-8e7a-1658019950c9","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [820ms]","name":"CommandCompleted","pid":5448,"thread":"tokio-rt-worker","ts":"2026-05-21T04:56:00.370331Z"}}
+==================== 2026-05-21T04:57:56.949529Z | 019e48e5-bfd3-7132-b808-17592c645796 ====================
+04:57:56.949744 [info ]: Installing dbt project and profile setup
+04:57:56.953227 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_1' instead
+04:57:57.019265 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+04:57:57.028272 [info ]: Success Project created successfully!
+04:57:57.032844 [info ]: Info Project name: jaffle_shop_1
+04:57:57.037626 [info ]: Info Project directory: jaffle_shop_1
+04:57:57.038329 [info ]: Info Setting up your profile...
+04:57:57.049742 [info ]: Info Creating new profile...
+04:58:32.944650 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+{"data":{"log_version":3,"version":"=2.0.0-preview.176"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019e48e8-68ee-7a00-9d4f-d1d02ea4523f","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.176","name":"MainReportVersion","pid":8560,"thread":"tokio-rt-worker","ts":"2026-05-21T05:00:51.364743Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019e48e8-68ee-7a00-9d4f-d1d02ea4523f","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":8560,"thread":"tokio-rt-worker","ts":"2026-05-21T05:00:51.364780Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019e48e8-68ee-7a00-9d4f-d1d02ea4523f","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":8560,"thread":"tokio-rt-worker","ts":"2026-05-21T05:00:51.374696Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019e48e8-68ee-7a00-9d4f-d1d02ea4523f","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":8560,"thread":"tokio-rt-worker","ts":"2026-05-21T05:00:51.375272Z"}}
+{"data":{"completed_at":"2026-05-21T05:00:52.094048Z","elapsed":0.7298710942268372,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019e48e8-68ee-7a00-9d4f-d1d02ea4523f","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [729ms]","name":"CommandCompleted","pid":8560,"thread":"tokio-rt-worker","ts":"2026-05-21T05:00:52.094228Z"}}
+==================== 2026-05-21T05:01:05.245693Z | 019e48e8-9f5b-7c40-8466-04908426f316 ====================
+05:01:05.245976 [info ]: Installing dbt project and profile setup
+05:01:05.313139 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+05:01:05.316340 [info ]: Success Project created successfully!
+05:01:05.316900 [info ]: Info Project name: jaffle_shop
+05:01:05.317336 [info ]: Info Project directory: jaffle_shop
+05:01:05.317655 [info ]: Info Setting up your profile...
+05:01:05.325676 [info ]: Info Creating new profile...
+{"data":{"log_version":3,"version":"=2.0.0-preview.176"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019e48e9-ae71-78f0-9409-1b26f338c975","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.176","name":"MainReportVersion","pid":7948,"thread":"tokio-rt-worker","ts":"2026-05-21T05:02:14.730001Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019e48e9-ae71-78f0-9409-1b26f338c975","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":7948,"thread":"tokio-rt-worker","ts":"2026-05-21T05:02:14.730116Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019e48e9-ae71-78f0-9409-1b26f338c975","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":7948,"thread":"tokio-rt-worker","ts":"2026-05-21T05:02:14.783539Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019e48e9-ae71-78f0-9409-1b26f338c975","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":7948,"thread":"tokio-rt-worker","ts":"2026-05-21T05:02:14.784068Z"}}
+{"data":{"completed_at":"2026-05-21T05:02:15.712398Z","elapsed":0.9871742725372314,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019e48e9-ae71-78f0-9409-1b26f338c975","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [987ms]","name":"CommandCompleted","pid":7948,"thread":"tokio-rt-worker","ts":"2026-05-21T05:02:15.712562Z"}}
+[0m12:04:29.842415 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E57A750980>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E577F70CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E57C9BB9D0>]}
+
+
+============================== 12:04:29.850697 | c6f6e57f-eed9-4e83-96e7-5fa844a05ec0 ==============================
+[0m12:04:29.850697 [info ] [MainThread]: Running with dbt=1.12.0-b1
+[0m12:04:29.851506 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt init', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:04:29.889682 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Admin\.dbt
+[0m12:05:25.491423 [debug] [MainThread]: Starter project path: C:\Users\Admin\Downloads\datathon pipeline\venv\Lib\site-packages\dbt\include\starter_project
+[0m12:05:25.565440 [info ] [MainThread]: Setting up your profile.
+[0m12:08:47.668700 [info ] [MainThread]: Profile dbt_project written to C:\Users\Admin\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m12:08:47.674803 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m12:08:47.676064 [info ] [MainThread]: dbt version: 1.12.0-b1
+[0m12:08:47.676825 [info ] [MainThread]: python version: 3.14.3
+[0m12:08:47.677465 [info ] [MainThread]: python path: C:\Users\Admin\Downloads\datathon pipeline\venv\Scripts\python.exe
+[0m12:08:47.678121 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:08:47.734525 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m12:08:47.735150 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m12:08:47.735759 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\Downloads\datathon pipeline\dbt_project\dbt_project.yml
+[0m12:08:47.737261 [info ] [MainThread]: adapter type: postgres
+[0m12:08:47.737887 [info ] [MainThread]: adapter version: 1.10.0
+[0m12:08:47.858012 [info ] [MainThread]: Configuration:
+[0m12:08:47.858731 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:08:47.859351 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m12:08:47.859844 [info ] [MainThread]: Required dependencies:
+[0m12:08:47.860414 [debug] [MainThread]: Executing "git --help"
+[0m12:08:47.863879 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m12:08:47.864609 [info ] [MainThread]: Connection:
+[0m12:08:47.865471 [info ] [MainThread]:   host: datathon2026
+[0m12:08:47.866085 [info ] [MainThread]:   port: 5432
+[0m12:08:47.866703 [info ] [MainThread]:   user: postgres
+[0m12:08:47.867364 [info ] [MainThread]:   database: datathon_elt
+[0m12:08:47.868039 [info ] [MainThread]:   schema: public
+[0m12:08:47.869167 [info ] [MainThread]:   connect_timeout: 10
+[0m12:08:47.870019 [info ] [MainThread]:   role: None
+[0m12:08:47.871647 [info ] [MainThread]:   search_path: None
+[0m12:08:47.872990 [info ] [MainThread]:   keepalives_idle: 0
+[0m12:08:47.873662 [info ] [MainThread]:   sslmode: None
+[0m12:08:47.874184 [info ] [MainThread]:   sslcert: None
+[0m12:08:47.874731 [info ] [MainThread]:   sslkey: None
+[0m12:08:47.875189 [info ] [MainThread]:   sslrootcert: None
+[0m12:08:47.875911 [info ] [MainThread]:   application_name: dbt
+[0m12:08:47.877003 [info ] [MainThread]:   retries: 1
+[0m12:08:47.877809 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m12:08:48.117829 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m12:08:51.792626 [debug] [MainThread]: Using postgres connection "debug"
+[0m12:08:51.793090 [debug] [MainThread]: On debug: select 1 as id
+[0m12:08:51.793435 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:08:54.550225 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+could not translate host name "datathon2026" to address: Name or service not known
+
+[0m12:08:57.230230 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m12:08:57.231202 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m12:08:57.232154 [debug] [MainThread]: On debug: No close available on handle
+[0m12:08:57.232843 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m12:08:57.234001 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m12:08:57.235041 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m12:08:57.236124 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  could not translate host name "datathon2026" to address: Name or service not known
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m12:08:57.237423 [info ] [MainThread]: Your new dbt project "dbt_project" was created!
+Initialized new project in C:\Users\Admin\Downloads\datathon pipeline\dbt_project\dbt_project
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:08:57.238492 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m12:08:57.241640 [debug] [MainThread]: Command `dbt init` succeeded at 12:08:57.241189 after 267.60 seconds
+[0m12:08:57.242769 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m12:08:57.243546 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E57C7F3820>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E57CB51C70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E577F6C6B0>]}
+[0m12:08:57.244414 [debug] [MainThread]: Flushing usage events
+[0m12:08:58.623278 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:12:30.126649 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C0320BCB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C00B34B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C0552B890>]}
+
+
+============================== 12:12:30.132787 | 5d17d1c8-5369-4e8c-83ed-ca525de9bc9c ==============================
+[0m12:12:30.132787 [info ] [MainThread]: Running with dbt=1.12.0-b1
+[0m12:12:30.133772 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:12:30.161297 [info ] [MainThread]: dbt version: 1.12.0-b1
+[0m12:12:30.161934 [info ] [MainThread]: python version: 3.14.3
+[0m12:12:30.162545 [info ] [MainThread]: python path: C:\Users\Admin\Downloads\datathon pipeline\venv\Scripts\python.exe
+[0m12:12:30.163125 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:12:30.230399 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m12:12:30.231071 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m12:12:30.231798 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\Downloads\datathon pipeline\dbt_project.yml
+[0m12:12:30.233196 [info ] [MainThread]: adapter type: postgres
+[0m12:12:30.233784 [info ] [MainThread]: adapter version: 1.10.0
+[0m12:12:30.234411 [info ] [MainThread]: Configuration:
+[0m12:12:30.235003 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:12:30.235494 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:12:30.236482 [info ] [MainThread]: Required dependencies:
+[0m12:12:30.237263 [debug] [MainThread]: Executing "git --help"
+[0m12:12:30.240093 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m12:12:30.240715 [info ] [MainThread]: Connection:
+[0m12:12:30.241772 [info ] [MainThread]:   host: localhost
+[0m12:12:30.242943 [info ] [MainThread]:   port: 5432
+[0m12:12:30.243808 [info ] [MainThread]:   user: postgres
+[0m12:12:30.244321 [info ] [MainThread]:   database: datathon_elt
+[0m12:12:30.244899 [info ] [MainThread]:   schema: public
+[0m12:12:30.245508 [info ] [MainThread]:   connect_timeout: 10
+[0m12:12:30.246044 [info ] [MainThread]:   role: None
+[0m12:12:30.246529 [info ] [MainThread]:   search_path: None
+[0m12:12:30.247231 [info ] [MainThread]:   keepalives_idle: 0
+[0m12:12:30.247829 [info ] [MainThread]:   sslmode: None
+[0m12:12:30.248456 [info ] [MainThread]:   sslcert: None
+[0m12:12:30.249122 [info ] [MainThread]:   sslkey: None
+[0m12:12:30.249851 [info ] [MainThread]:   sslrootcert: None
+[0m12:12:30.250370 [info ] [MainThread]:   application_name: dbt
+[0m12:12:30.250847 [info ] [MainThread]:   retries: 1
+[0m12:12:30.251614 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m12:12:30.492743 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m12:12:30.548429 [debug] [MainThread]: Using postgres connection "debug"
+[0m12:12:30.548842 [debug] [MainThread]: On debug: select 1 as id
+[0m12:12:30.549118 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:12:30.671967 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "datathon_elt" does not exist
+
+[0m12:12:30.826751 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m12:12:30.827374 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m12:12:30.827845 [debug] [MainThread]: On debug: No close available on handle
+[0m12:12:30.828268 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m12:12:30.829033 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m12:12:30.829782 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Admin\Downloads\datathon pipeline\dbt_project.yml> not found
+
+[0m12:12:30.830488 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m12:12:30.831188 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "datathon_elt" does not exist
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m12:12:30.832354 [debug] [MainThread]: Command `dbt debug` failed at 12:12:30.832211 after 0.91 seconds
+[0m12:12:30.832756 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m12:12:30.833123 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C05722520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C05743410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020C057F08D0>]}
+[0m12:12:30.833539 [debug] [MainThread]: Flushing usage events
+[0m12:12:32.103195 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:13:21.736473 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCD5A2BCB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCD3344A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCD7D4B890>]}
+
+
+============================== 12:13:21.741477 | dfe8c00d-8cb0-46e1-a400-5ee43bc2223a ==============================
+[0m12:13:21.741477 [info ] [MainThread]: Running with dbt=1.12.0-b1
+[0m12:13:21.742769 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m12:13:21.769851 [info ] [MainThread]: dbt version: 1.12.0-b1
+[0m12:13:21.770452 [info ] [MainThread]: python version: 3.14.3
+[0m12:13:21.770997 [info ] [MainThread]: python path: C:\Users\Admin\Downloads\datathon pipeline\venv\Scripts\python.exe
+[0m12:13:21.771487 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m12:13:21.839519 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m12:13:21.840267 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m12:13:21.840759 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\Downloads\datathon pipeline\dbt_project.yml
+[0m12:13:21.842450 [info ] [MainThread]: adapter type: postgres
+[0m12:13:21.843061 [info ] [MainThread]: adapter version: 1.10.0
+[0m12:13:21.843697 [info ] [MainThread]: Configuration:
+[0m12:13:21.844228 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m12:13:21.844683 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m12:13:21.845462 [info ] [MainThread]: Required dependencies:
+[0m12:13:21.846123 [debug] [MainThread]: Executing "git --help"
+[0m12:13:21.849142 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m12:13:21.849680 [info ] [MainThread]: Connection:
+[0m12:13:21.850379 [info ] [MainThread]:   host: localhost
+[0m12:13:21.850974 [info ] [MainThread]:   port: 5432
+[0m12:13:21.851628 [info ] [MainThread]:   user: postgres
+[0m12:13:21.852228 [info ] [MainThread]:   database: datathon_elt
+[0m12:13:21.852769 [info ] [MainThread]:   schema: public
+[0m12:13:21.853205 [info ] [MainThread]:   connect_timeout: 10
+[0m12:13:21.853656 [info ] [MainThread]:   role: None
+[0m12:13:21.854104 [info ] [MainThread]:   search_path: None
+[0m12:13:21.854514 [info ] [MainThread]:   keepalives_idle: 0
+[0m12:13:21.855309 [info ] [MainThread]:   sslmode: None
+[0m12:13:21.855926 [info ] [MainThread]:   sslcert: None
+[0m12:13:21.856405 [info ] [MainThread]:   sslkey: None
+[0m12:13:21.856918 [info ] [MainThread]:   sslrootcert: None
+[0m12:13:21.857397 [info ] [MainThread]:   application_name: dbt
+[0m12:13:21.858588 [info ] [MainThread]:   retries: 1
+[0m12:13:21.859613 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m12:13:22.116826 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m12:13:22.184206 [debug] [MainThread]: Using postgres connection "debug"
+[0m12:13:22.199716 [debug] [MainThread]: On debug: select 1 as id
+[0m12:13:22.200129 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m12:13:22.400791 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "datathon_elt" does not exist
+
+[0m12:13:22.494838 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m12:13:22.495449 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m12:13:22.495853 [debug] [MainThread]: On debug: No close available on handle
+[0m12:13:22.496248 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m12:13:22.496916 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m12:13:22.497415 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Admin\Downloads\datathon pipeline\dbt_project.yml> not found
+
+[0m12:13:22.497876 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m12:13:22.498339 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "localhost" (::1), port 5432 failed: FATAL:  database "datathon_elt" does not exist
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m12:13:22.499354 [debug] [MainThread]: Command `dbt debug` failed at 12:13:22.499216 after 0.92 seconds
+[0m12:13:22.499719 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m12:13:22.500068 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCD7E92520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCD7EB3410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DCD7F608D0>]}
+[0m12:13:22.500472 [debug] [MainThread]: Flushing usage events
+[0m12:13:23.738731 [debug] [MainThread]: An error was encountered while trying to flush usage events
+{"data":{"log_version":3,"version":"=2.0.0-preview.176"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019e4ac1-4a12-79d2-a1d6-8648facfaebd","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.176","name":"MainReportVersion","pid":3116,"thread":"tokio-rt-worker","ts":"2026-05-21T13:37:21.982543Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019e4ac1-4a12-79d2-a1d6-8648facfaebd","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":3116,"thread":"tokio-rt-worker","ts":"2026-05-21T13:37:21.983235Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019e4ac1-4a12-79d2-a1d6-8648facfaebd","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":3116,"thread":"tokio-rt-worker","ts":"2026-05-21T13:37:22.003787Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019e4ac1-4a12-79d2-a1d6-8648facfaebd","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":3116,"thread":"tokio-rt-worker","ts":"2026-05-21T13:37:22.005316Z"}}
+{"data":{"completed_at":"2026-05-21T13:37:25.797089Z","elapsed":3.818984270095825,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019e4ac1-4a12-79d2-a1d6-8648facfaebd","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [3.8s]","name":"CommandCompleted","pid":3116,"thread":"tokio-rt-worker","ts":"2026-05-21T13:37:25.799495Z"}}
+[0m20:38:45.674911 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000294F8C8BCB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000294F65B8A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000294FAFAB890>]}
+
+
+============================== 20:38:45.681763 | 2b306e6a-3901-44d3-98ce-72b43561a26d ==============================
+[0m20:38:45.681763 [info ] [MainThread]: Running with dbt=1.12.0-b1
+[0m20:38:45.683540 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:38:45.727007 [info ] [MainThread]: dbt version: 1.12.0-b1
+[0m20:38:45.727654 [info ] [MainThread]: python version: 3.14.3
+[0m20:38:45.728209 [info ] [MainThread]: python path: C:\Users\Admin\Downloads\datathon pipeline\venv\Scripts\python.exe
+[0m20:38:45.728746 [info ] [MainThread]: os info: Windows-11-10.0.22631-SP0
+[0m20:38:45.974254 [info ] [MainThread]: Using profiles dir at C:\Users\Admin\.dbt
+[0m20:38:45.974840 [info ] [MainThread]: Using profiles.yml file at C:\Users\Admin\.dbt\profiles.yml
+[0m20:38:45.975432 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Admin\Downloads\datathon pipeline\dbt_project.yml
+[0m20:38:45.976838 [info ] [MainThread]: adapter type: postgres
+[0m20:38:45.977378 [info ] [MainThread]: adapter version: 1.10.0
+[0m20:38:45.978016 [info ] [MainThread]: Configuration:
+[0m20:38:45.978525 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:38:45.978976 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m20:38:45.979653 [info ] [MainThread]: Required dependencies:
+[0m20:38:45.980355 [debug] [MainThread]: Executing "git --help"
+[0m20:38:45.984898 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m20:38:45.985683 [info ] [MainThread]: Connection:
+[0m20:38:45.987287 [info ] [MainThread]:   host: localhost
+[0m20:38:45.987979 [info ] [MainThread]:   port: 5432
+[0m20:38:45.989137 [info ] [MainThread]:   user: postgres
+[0m20:38:45.990236 [info ] [MainThread]:   database: datathon2026
+[0m20:38:45.991003 [info ] [MainThread]:   schema: public
+[0m20:38:45.991610 [info ] [MainThread]:   connect_timeout: 10
+[0m20:38:45.992236 [info ] [MainThread]:   role: None
+[0m20:38:45.994470 [info ] [MainThread]:   search_path: None
+[0m20:38:45.996572 [info ] [MainThread]:   keepalives_idle: 0
+[0m20:38:45.997738 [info ] [MainThread]:   sslmode: None
+[0m20:38:45.999215 [info ] [MainThread]:   sslcert: None
+[0m20:38:46.000391 [info ] [MainThread]:   sslkey: None
+[0m20:38:46.001119 [info ] [MainThread]:   sslrootcert: None
+[0m20:38:46.001772 [info ] [MainThread]:   application_name: dbt
+[0m20:38:46.002533 [info ] [MainThread]:   retries: 1
+[0m20:38:46.003494 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m20:38:46.599544 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m20:38:48.998551 [debug] [MainThread]: Using postgres connection "debug"
+[0m20:38:48.999008 [debug] [MainThread]: On debug: select 1 as id
+[0m20:38:48.999383 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:38:49.254580 [debug] [MainThread]: SQL status: SELECT 1 in 0.255 seconds
+[0m20:38:49.256130 [debug] [MainThread]: On debug: Close
+[0m20:38:49.256705 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m20:38:49.257343 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m20:38:49.258094 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Admin\Downloads\datathon pipeline\dbt_project.yml> not found
+
+[0m20:38:49.258797 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m20:38:49.260139 [debug] [MainThread]: Command `dbt debug` failed at 20:38:49.259961 after 3.75 seconds
+[0m20:38:49.260568 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m20:38:49.260951 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000294FB102520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000294FB123410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000294FB1D08D0>]}
+[0m20:38:49.261393 [debug] [MainThread]: Flushing usage events
+[0m20:38:51.597402 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:43:17.068240 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002945949BCB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000029456DC8A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002945B80B890>]}
+
+
+============================== 20:43:17.073006 | 5ea502e8-f7e0-40e5-802d-d318515db294 ==============================
+[0m20:43:17.073006 [info ] [MainThread]: Running with dbt=1.12.0-b1
+[0m20:43:17.073752 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Admin\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt run --select stg_orders', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:43:17.074277 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Admin\Downloads\datathon pipeline\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m20:43:17.075288 [debug] [MainThread]: Command `dbt run` failed at 20:43:17.075134 after 0.25 seconds
+[0m20:43:17.075678 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002945B66AB10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002945B7A2450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002945B7C38A0>]}
+[0m20:43:17.076106 [debug] [MainThread]: Flushing usage events
+[0m20:43:19.374410 [debug] [MainThread]: An error was encountered while trying to flush usage events
+{"data":{"log_version":3,"version":"=2.0.0-preview.176"},"info":{"category":"","code":"A001","extra":{},"invocation_id":"019e599e-1688-7770-8722-f42ef5759d60","level":"info","msg":"Running with dbt-fusion=2.0.0-preview.176","name":"MainReportVersion","pid":12660,"thread":"tokio-rt-worker","ts":"2026-05-24T10:53:13.368686Z"}}
+{"data":{"args":{"debug":"false","invocation_command":"C:\\Users\\Admin\\.local\\bin\\dbt.exe license info --json --log-format json","log_format":"json","quiet":"false","write_json":"true"}},"info":{"category":"","code":"A002","extra":{},"invocation_id":"019e599e-1688-7770-8722-f42ef5759d60","level":"debug","msg":"running dbt-fusion with arguments {\"command\":\"license\",\"vars\":\"{}\",\"limit\":\"10\",\"debug\":false,\"log_format\":\"json\",\"quiet\":false,\"write_json\":true,\"write_catalog\":false}","name":"MainReportArgs","pid":12660,"thread":"tokio-rt-worker","ts":"2026-05-24T10:53:13.368943Z"}}
+{"data":{},"info":{"category":"","code":"","extra":{},"invocation_id":"019e599e-1688-7770-8722-f42ef5759d60","level":"debug","msg":"No active cloud project configured, skipping remote license","name":"Generic","pid":12660,"thread":"tokio-rt-worker","ts":"2026-05-24T10:53:13.383748Z"}}
+{"data":{"columns":[],"is_inline":true,"node_name":"license_info","output_format":"json","preview":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","unique_id":"license.info"},"info":{"category":"","code":"Q041","extra":{},"invocation_id":"019e599e-1688-7770-8722-f42ef5759d60","level":"info","msg":"{\n  \"status\": \"not_found\",\n  \"licensing_enabled\": true\n}","name":"ShowNode","pid":12660,"thread":"tokio-rt-worker","ts":"2026-05-24T10:53:13.385335Z"}}
+{"data":{"completed_at":"2026-05-24T10:53:14.344679Z","elapsed":1.0036532878875732,"success":true},"info":{"category":"","code":"Q039","extra":{},"invocation_id":"019e599e-1688-7770-8722-f42ef5759d60","level":"info","msg":"\n==================== Execution Summary =====================\nFinished 'license' successfully [1.0s]","name":"CommandCompleted","pid":12660,"thread":"tokio-rt-worker","ts":"2026-05-24T10:53:14.347104Z"}}
